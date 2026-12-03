@@ -1,0 +1,38 @@
+Graphic LCD Interfacing Using Renesas RL78/G13
+
+Project Overview
+
+This project demonstrates interfacing a 128×64 monochrome graphic LCD (TM12864A8CCWGWA) with the Renesas RL78/G13 microcontroller (R5F100ACA).
+The application is developed in Embedded C using Renesas CubeSuite+ IDE and CA78K0R compiler.
+
+Hardware Components
+
+- Microcontroller: Renesas RL78/G13 (R5F100ACA)
+- Display: TM12864A8CCWGWA (128×64 Graphic LCD)
+- Development Environment: Renesas CubeSuite+
+- Compiler: CA78K0R
+- Interface: 8-bit Parallel Interface
+
+Software Features
+
+- LCD initialization and hardware reset
+- Command and data transmission
+- Display clearing
+- ASCII character display
+- String display
+- Page and column addressing
+- Custom character/font display
+
+Communication Interface
+
+The LCD is interfaced using an 8-bit parallel data bus with separate control signals for command/data selection, read/write operations, chip selection, and reset.
+
+Development Tools
+
+- Renesas CubeSuite+
+- CA78K0R Compiler
+- Embedded C
+
+Project Objective
+
+To develop a reusable graphic LCD driver for the Renesas RL78/G13 microcontroller, enabling text and custom graphics to be displayed through low-level hardware interfacing.
